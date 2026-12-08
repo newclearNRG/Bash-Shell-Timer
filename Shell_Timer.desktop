@@ -1,0 +1,12 @@
+[Desktop Entry]
+Comment=Simple Bash Script Timer
+Exec=alacritty -o "window.dimensions.columns=24" -o "window.dimensions.lines=5" -e /path/to/the/script/timer.sh
+Icon=org.kde.plasma.timer
+Name=Shell Timer
+NoDisplay=false
+PrefersNonDefaultGPU=false
+StartupNotify=true
+Terminal=false
+Type=Application
+X-KDE-SubstituteUID=false
+Categories=Utility;
